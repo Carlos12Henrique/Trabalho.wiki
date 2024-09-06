@@ -4,7 +4,7 @@
 
 | Desempenho |Pré-condições |
 | --- | --- |
-| 100 acessos por minuto | Upload de arquivo | O Sistema deve estar online |
+| 100 acessos por minuto |O Sistema deve estar online |
 
 
 
