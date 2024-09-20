@@ -6,7 +6,7 @@
 
 * 4-O projeto se refere a (1)site, (2)sistema ou (3)aplicativo? OU todos? Site
 
-* 5-A empresa possui Marca ou Manual de identidade Visual? 
+* 5-A empresa possui Marca ou Manual de identidade Visual? Sim
 
 * 6-Qual o objetivo do projeto? Descobrir se uma notícia é falsa ou não
 
